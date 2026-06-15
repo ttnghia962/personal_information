@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Georgia', serif; font-size: 13px; color: #1a1a1a; background: #d6d6d6; min-height: 100vh; padding: 48px 24px; font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+body { font-family: 'Calibri', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: #1a1a1a; background: #d6d6d6; min-height: 100vh; padding: 48px 24px; }
 
 .page { max-width: 760px; margin: 0 auto; padding: 36px 40px; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.18); }
 
@@ -48,7 +48,17 @@ a.contact-item:hover { text-decoration: underline; text-underline-offset: 2px; }
 .edu-degree { font-size: 12px; color: #444; margin-top: 2px; }
 .edu-meta { font-size: 11px; color: #666; white-space: nowrap; }
 
+@page { size: A4; margin: 10mm 0; }
+
 @media print {
   body { font-size: 11px; background: #fff; padding: 0; }
-  .page { padding: 20px 24px; box-shadow: none; }
+  .page { padding: 0 24px; box-shadow: none; }
+  .header { margin-bottom: 12px; }
+  .tagline { margin-top: 7px; }
+  .body { gap: 9px; }
+  .section { padding-top: 8px; }
+  .sec-title { margin-bottom: 6px; }
+  .exp-bullets li { margin-bottom: 2px; }
+  .exp-item, .proj-item, .edu-item { break-inside: avoid; }
+  .sec-title { break-after: avoid; }
 }

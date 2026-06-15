@@ -50,10 +50,11 @@
           <div class="exp-meta">2024 — 2026</div>
         </div>
         <ul class="exp-bullets">
-          <li>Designed and shipped an <b>AI chatbot</b> for the RSPro automotive platform, helping users answer questions about their vehicles and repair procedures — routing queries to structured repair records (fix names, parts, procedures, labor cost) via a secured API layer.</li>
-          <li>Engineered an <b>AI document processing pipeline</b> that ingests heterogeneous OEM documents — Excel, Word, and PDF including flowcharts and embedded images — and maps their unstructured content into a normalised PostgreSQL schema, with LLM-assisted field extraction and human-in-the-loop review.</li>
+          <li>Deployed and optimised <b>open-weight LLMs (7B–14B)</b> on-prem with <b>Ollama and llama.cpp</b> — applying <b>GGUF Q4/Q8</b> and <b>AWQ/GPTQ quantization</b> to keep sensitive data in-house while cutting inference cost.</li>
+          <li>Designed and shipped an <b>AI chatbot</b> for the RepairSolution Pro automotive platform, routing user queries to structured repair records (fix names, parts, procedures, labor cost) via a secured API layer — cutting redundant LLM/API calls by <b>~70%</b> through response caching and intent classification.</li>
+          <li>Engineered an <b>AI document processing pipeline</b> that ingests heterogeneous OEM documents — Excel, Word, and PDF including flowcharts and embedded images — into a normalised structured schema, reaching <b>~90–95% field-extraction accuracy</b> with LLM-assisted extraction and human-in-the-loop review on low-confidence cases.</li>
           <li>Built an <b>AI web scraping system</b> with adaptive parsers and LLM-assisted extraction to harvest structured data from heterogeneous sources at scale.</li>
-          <li>Owned the full lifecycle — prompt design, evaluation, model selection, deployment, and monitoring — across multiple production endpoints.</li>
+          <li>Owned the full lifecycle — prompt design, evaluation, model selection, quantization, deployment, and monitoring — across multiple production endpoints.</li>
         </ul>
       </div>
     </section>
@@ -75,6 +76,15 @@
           <span class="item">Hugging Face</span>
           <span class="item">scikit-learn</span>
           <span class="item">ONNX</span>
+        </div>
+
+        <div class="label">Local Inference</div>
+        <div class="vals">
+          <span class="item">Ollama</span>
+          <span class="item">llama.cpp / GGUF</span>
+          <span class="item">LM Studio</span>
+          <span class="item">vLLM</span>
+          <span class="item">Quantization (Q4/Q8, AWQ, GPTQ)</span>
         </div>
 
         <div class="label">LLM Stack</div>
@@ -102,7 +112,6 @@
           <span class="item">FastAPI</span>
           <span class="item">Flask</span>
           <span class="item">Docker</span>
-          <span class="item">PostgreSQL</span>
         </div>
 
         <div class="label">Cloud &amp; MLOps</div>
@@ -120,23 +129,23 @@
 
       <div class="proj-item">
         <div class="proj-head">
-          <span class="proj-name">RSPro Support Chatbot</span>
-          <span class="proj-stack">Python · LangChain · OpenAI · FastAPI</span>
+          <span class="proj-name">RepairSolution Pro Support Chatbot</span>
+          <span class="proj-stack">Python · LangChain · LLM · FastAPI</span>
         </div>
         <ul class="exp-bullets">
           <li>Built and deployed an <b>LLM repair-assistant</b> that resolves automotive queries from Year/Make/Model/Engine/DTC inputs, routing natural-language questions to structured repair records (parts, procedures, labor cost) through a secured API layer.</li>
-          <li>Reduced redundant API calls by caching responses and resolving follow-up questions via <b>intent classification</b> over cached records instead of re-querying.</li>
+          <li>Cut redundant LLM/API calls by <b>~70%</b> via response caching and <b>intent classification</b>, and grounded answers in the repair database with retrieval over structured records to minimise hallucinations.</li>
         </ul>
       </div>
 
       <div class="proj-item">
         <div class="proj-head">
           <span class="proj-name">AI Data Processor</span>
-          <span class="proj-stack">Python · LLM · PostgreSQL</span>
+          <span class="proj-stack">Python · Local LLM</span>
         </div>
         <ul class="exp-bullets">
-          <li>Engineered a multi-format <b>ingestion pipeline</b> (Excel, Word, PDF — including flowcharts) that maps unstructured OEM documents into a normalized PostgreSQL schema with a dedicated processing path per format.</li>
-          <li>Applied LLM reasoning to extract standardized fields per document and auto-route low-confidence cases to <b>human-in-the-loop review</b>, eliminating manual data entry.</li>
+          <li>Engineered a multi-format <b>ingestion pipeline</b> (Excel, Word, PDF — including flowcharts and embedded images) that maps <b>hundreds of unstructured OEM documents</b> into a normalized structured schema with a dedicated processing path per format.</li>
+          <li>Ran field extraction on a <b>quantized open-weight LLM served fully on-prem</b>, reaching <b>~90–95% accuracy</b> and auto-routing only low-confidence cases to <b>human-in-the-loop review</b> — eliminating manual data entry while keeping confidential OEM data in-house.</li>
         </ul>
       </div>
 
@@ -146,8 +155,8 @@
           <span class="proj-stack">Python · Playwright · LLM extraction</span>
         </div>
         <ul class="exp-bullets">
-          <li>Developed a <b>Playwright scraping pipeline</b> collecting the full product schema — pricing, sales volume, listing data — for up to <b>2,000 Amazon ASINs</b>.</li>
-          <li>Synthesized pricing, demand, and sales signals with LLM extraction into insights that informed <b>C-level investment decisions</b>.</li>
+          <li>Developed a <b>Playwright scraping pipeline</b> with adaptive parsers collecting the full product schema — pricing, sales volume, listing data — for up to <b>2,000 Amazon ASINs</b>.</li>
+          <li>Synthesized pricing, demand, and sales signals with LLM extraction into a structured market view that <b>directly informed C-level investment decisions</b>.</li>
         </ul>
       </div>
     </section>
