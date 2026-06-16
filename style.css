@@ -1,7 +1,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Calibri', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: #1a1a1a; background: #d6d6d6; min-height: 100vh; padding: 48px 24px; }
 
-.page { max-width: 760px; margin: 0 auto; padding: 36px 40px; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.18); }
+.page { max-width: 760px; margin: 0 auto; padding: 36px 40px; background: #f0eee6; box-shadow: 0 2px 16px rgba(0,0,0,0.18); }
 
 /* Header */
 .header { text-align: center; margin-bottom: 20px; }
